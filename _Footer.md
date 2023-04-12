@@ -1,1 +1,1 @@
-`_### Just keeping the powder dry_`
+_### Just keeping the powder dry_
